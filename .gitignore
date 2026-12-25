@@ -1,0 +1,17 @@
+.deps/
+.benchmark-tools/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.tokenlab/
+benchmark/results/
+benchmark/heldout-data/
+.env
+.env.*
+.codex-attachments/
+*.sqlite3*
+*.zip
+build/
+dist/
